@@ -1,0 +1,67 @@
+{
+  "name": "zacode-clone-extension",
+  "displayName": "Zacode Template Fullstack",
+  "description": "Zacode - Fast Template Fullstack",
+  "version": "1.0.5",
+  "publisher": "zacode",
+  "icon": "images/logo.png",
+  "engines": {
+    "vscode": "^1.74.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/zacode-clone-extension.git"
+  },
+  "galleryBanner": {
+    "color": "#1e1e1e",
+    "theme": "dark"
+  },
+  "activationEvents": [
+    "onCommand:zacode.cloneFlutter",
+    "onCommand:zacode.cloneFrontend",
+    "onCommand:zacode.cloneBackend"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "zacode.cloneFlutter",
+        "title": "Clone Flutter Template",
+        "category": "Zacode",
+        "description": "Clone Flutter Template Login Repository"
+      },
+      {
+        "command": "zacode.cloneFrontend",
+        "title": "Clone Go Template",
+        "category": "Zacode",
+        "description": "Clone Go Template Login Repository"
+      },
+      {
+        "command": "zacode.cloneBackend",
+        "title": "Clone Next Template",
+        "category": "Zacode",
+        "description": "Clone Next Template Login Repository"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "package": "vsce package",
+    "publish": "vsce publish"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/vscode": "^1.74.0",
+    "typescript": "^5.0.0",
+    "@vscode/vsce": "^2.22.0"
+  },
+  "dependencies": {
+    "simple-git": "^3.20.0"
+  }
+}
+
