@@ -8,7 +8,6 @@ interface Repository {
     url: string;
     description: string;
 }
-//ovsxp_6efceb0a-e89c-4ddf-b82a-aabfc8034197
 const repositories: Repository[] = [
     {
         label: 'Flutter Template Login (FLUTTER-TEMPLATE-LOGIN)',
@@ -24,6 +23,11 @@ const repositories: Repository[] = [
         label: 'Next Template Login (NEXT-TEMPLATE-LOGIN)',
         url: 'https://github.com/Sanjaee/NEXT-TEMPLATE-LOGIN.git',
         description: 'Repository Next Template Login'
+    },
+    {
+        label: 'Next Drizzle (MVC) Template Login',
+        url: 'https://github.com/Sanjaee/NEXT-DRIZZEL-TEMPLATE-LOGIN.git',
+        description: 'Repository Next Drizzle Template Login'
     }
 ];
 
@@ -31,21 +35,26 @@ export function activate(context: vscode.ExtensionContext) {
     console.log('Zacode Clone Extension is now active!');
 
     // Command untuk clone Flutter Template
-    const flutterCommand = vscode.commands.registerCommand('zacode.cloneFlutter', async () => {
+    const flutterCommand = vscode.commands.registerCommand('sanjaee.cloneFlutter', async () => {
         await cloneSelectedRepo(repositories[0]);
     });
 
     // Command untuk clone Frontend Template
-    const frontendCommand = vscode.commands.registerCommand('zacode.cloneFrontend', async () => {
+    const frontendCommand = vscode.commands.registerCommand('sanjaee.cloneFrontend', async () => {
         await cloneSelectedRepo(repositories[1]);
     });
 
     // Command untuk clone Backend Template
-    const backendCommand = vscode.commands.registerCommand('zacode.cloneBackend', async () => {
+    const backendCommand = vscode.commands.registerCommand('sanjaee.cloneBackend', async () => {
         await cloneSelectedRepo(repositories[2]);
     });
 
-    context.subscriptions.push(flutterCommand, frontendCommand, backendCommand);
+    // Command untuk clone Next Drizzle Template
+    const nextDrizzleCommand = vscode.commands.registerCommand('sanjaee.cloneNextDrizzle', async () => {
+        await cloneSelectedRepo(repositories[3]);
+    });
+
+    context.subscriptions.push(flutterCommand, frontendCommand, backendCommand, nextDrizzleCommand);
 }
 
 async function cloneSelectedRepo(repo: Repository) {

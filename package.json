@@ -2,8 +2,10 @@
   "name": "zacode-clone-extension",
   "displayName": "Zacode Template Fullstack",
   "description": "Zacode - Fast Template Fullstack",
-  "version": "1.0.5",
-  "publisher": "zacode",
+  "version": "2.0.0",
+  "publisher": "Sanjaee",
+  "author": "Sanjaee",
+  "license": "MIT",
   "icon": "images/logo.png",
   "engines": {
     "vscode": "^1.74.0"
@@ -11,39 +13,55 @@
   "categories": [
     "Other"
   ],
+  "keywords": [
+    "template",
+    "clone",
+    "flutter",
+    "go",
+    "nextjs",
+    "zacode"
+  ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/your-username/zacode-clone-extension.git"
+    "url": "https://github.com/Sanjaee/zacode-clone-extension.git"
+  },
+  "homepage": "https://github.com/Sanjaee/zacode-clone-extension#readme",
+  "bugs": {
+    "url": "https://github.com/Sanjaee/zacode-clone-extension/issues"
   },
   "galleryBanner": {
     "color": "#1e1e1e",
     "theme": "dark"
   },
   "activationEvents": [
-    "onCommand:zacode.cloneFlutter",
-    "onCommand:zacode.cloneFrontend",
-    "onCommand:zacode.cloneBackend"
+    "onStartupFinished"
   ],
   "main": "./out/extension.js",
   "contributes": {
     "commands": [
       {
-        "command": "zacode.cloneFlutter",
+        "command": "sanjaee.cloneFlutter",
         "title": "Clone Flutter Template",
-        "category": "Zacode",
+        "category": "sanjaee",
         "description": "Clone Flutter Template Login Repository"
       },
       {
-        "command": "zacode.cloneFrontend",
+        "command": "sanjaee.cloneFrontend",
         "title": "Clone Go Template",
-        "category": "Zacode",
+        "category": "sanjaee",
         "description": "Clone Go Template Login Repository"
       },
       {
-        "command": "zacode.cloneBackend",
+        "command": "sanjaee.cloneBackend",
         "title": "Clone Next Template",
         "category": "Zacode",
         "description": "Clone Next Template Login Repository"
+      },
+      {
+        "command": "sanjaee.cloneNextDrizzle",
+        "title": "Clone Next Drizzle Template",
+        "category": "Zacode",
+        "description": "Clone Next Drizzle (MVC) Template Login Repository"
       }
     ]
   },

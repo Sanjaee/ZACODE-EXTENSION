@@ -2,7 +2,6 @@
 
 **Zacode - Fast Template Fullstack**
 
-![Zacode Extension](images/baner.png)
 
 Extension untuk Cursor/VS Code yang memudahkan cloning repository template fullstack Zacode dengan cepat.
 
